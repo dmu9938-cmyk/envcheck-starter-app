@@ -1,9 +1,16 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["app"]
+
 [project]
 name = "envcheck-starter-app"
 version = "0.1.0"
-description = "Production-ready Python service starter template using envcheck-lite for startup config validation."
+description = "Example Python service using envcheck-lite for startup config validation."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-  "envcheck-lite>=0.1.0",
+  "envcheck-lite @ git+https://github.com/dmu9938-cmyk/envcheck-lite.git@main",
 ]

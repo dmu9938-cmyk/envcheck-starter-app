@@ -21,7 +21,12 @@ def main() -> None:
     )
     server = HTTPServer((config["HOST"], config["PORT"]), HealthHandler)
     print(f"Serving on http://{config['HOST']}:{config['PORT']} (debug={config['DEBUG']})")
-    server.serve_forever()
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
 
 
 if __name__ == "__main__":

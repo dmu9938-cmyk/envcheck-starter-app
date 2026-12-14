@@ -1,1 +1,1 @@
-envcheck-lite>=0.1.0
+envcheck-lite @ git+https://github.com/dmu9938-cmyk/envcheck-lite.git@main
